@@ -1,0 +1,8 @@
+torch
+transformers
+numpy
+tqdm
+seqeval
+faker
+protobuf
+tiktoken
